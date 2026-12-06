@@ -12,7 +12,7 @@ Leveraging my degree to learn cybersecurity and protect others from rising cyber
 |-----------------------------------------------|----------------------------|
 | Hardware and Network Troubleshooting          | <a href="https://github.com/molasemicaa-sketch/Windows-IT-support-Case-Studies"> IT Support Case Studies </a>|
 | System Administration| <a href="https://github.com/sinNUMpi-ni-mica451/System-Administration"> Client-Server Homelab</a>|
-| SIEM log monitoring | <a href =" " > SOC Lab </a> 
+| SIEM log monitoring | <a href ="https://github.com/sinNUMpi-ni-mica451/SOC-Home-Lab" > SOC Lab </a> 
 | Network Traffic Analysis| <a href="https://github.com/sinNUMpi-ni-mica451/Wireshark-"> Wireshark Packet Captures|
 | Web Design | <a href= "https://github.com/molasemicaa-sketch/Web-Design-Projects" >Web Design Projects</a> |
 
