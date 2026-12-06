@@ -1,4 +1,4 @@
-# Hi! It's Mica!
+# Hi! It's Mica! Cute and Harmless ૮ ˶ᵔ ᵕ ᵔ˶ ა
 <a href="https://linkedin.com/in/
 molase-micaa"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
